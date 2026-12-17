@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<title>IoT &amp; Edge AI — Jeevan A</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@100..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/src/styles/room.css" />
+<script>if(/[?&]embed\b/.test(location.search))document.documentElement.classList.add('embed');try{if(localStorage.getItem('jeevan-mode')==='dark')document.documentElement.dataset.mode='dark'}catch(e){}</script>
+</head>
+<body>
+<div class="glow" aria-hidden="true"></div>
+<header class="rn" id="rn">
+  <div class="rn__in">
+    <a class="backd" id="backDoors" href="/#works"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>Back to the doors</a>
+    <nav aria-label="Primary"><ul><li><button data-nav="home">Home</button></li><li><button data-nav="door:0">Full-Stack Web</button></li><li><button data-nav="door:1" aria-current="page">IoT &amp; Edge AI</button></li><li><button data-nav="door:2">Core Java</button></li><li><button data-nav="door:3">AI / ML &amp; Research</button></li><li><button data-nav="about">My story</button></li><li><button data-nav="contact">Contact</button></li></ul></nav>
+    <div class="rn__clock" aria-label="Local time"><span>Bengaluru</span><b data-ftime>—</b><span class="d">•</span><span class="d" data-fdate></span></div>
+    <button class="rn__menu" id="rnMenu" aria-expanded="false" aria-controls="rnPanel"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg><span>Menu</span></button>
+  </div>
+  <div class="rn__panel" id="rnPanel" role="dialog" aria-modal="true" aria-label="Menu">
+    <div class="rn__phead"><span class="rn__plbl">Menu</span><button class="rn__pclose" id="rnClose" aria-label="Close menu"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg></button></div>
+    <div class="rn__plist"><button data-nav="home">Home</button><button data-nav="door:0">Full-Stack Web</button><button data-nav="door:1" aria-current="page">IoT &amp; Edge AI</button><button data-nav="door:2">Core Java</button><button data-nav="door:3">AI / ML &amp; Research</button><button data-nav="about">My story</button><button data-nav="contact">Contact</button></div>
+    <p class="rn__pfoot">Jeevan A · imjeevv@gmail.com<br>Bengaluru, India</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="intro">
+    <h1>IoT &amp; Edge AI</h1>
+    <div>
+      <p>Embedded sensor wearables and low-latency deep learning inference deployed directly on edge hardware—ESP32-C3 microcontrollers and NVIDIA Jetson Orin Nano.</p>
+      <span class="count">02 Flagship Systems</span>
+    </div>
+  </section>
+
+  <section class="stack" id="stack" aria-label="Projects">
+    <article class="card" style="--i:0" aria-labelledby="p0">
+      <div class="card__in">
+        <div class="card__info">
+          <p class="card__meta"><span>Ongoing · RDF Seed Project, RIT</span><i></i><span class="no">01</span></p>
+          <h2 id="p0">FlockSense Wearable</h2>
+          <p class="sub">IoT &amp; ML Wearable for Livestock Health Monitoring</p>
+          <p class="desc">Built an IoT wearable collar (ESP32-C3, IMU and temperature sensors) that classifies animal behaviour on-device every second and streams data over Wi-Fi to a Node.js/Express + SQLite farm server with SSE live monitoring. 2 collars live (15 more planned); ML-based disease prediction in progress.</p>
+          <ul class="tags"><li>ESP32-C3</li><li>IMU &amp; Temp</li><li>Node.js</li><li>SQLite</li><li>React.js</li><li>SSE &amp; JWT</li></ul>
+          <span class="note">2 collars live · 15 more planned</span>
+        </div>
+        <div class="stage" aria-hidden="true">
+          <div class="mon"><div class="mon__body"><div class="mon__screen">
+            <div class="mon__ui">
+              <div class="mui__bar"><span class="mui__dots"><i></i><i></i><i></i></span><span class="mui__pulse">ESP32-C3 · 1Hz ON-DEVICE</span></div>
+              <div>
+                <div class="mui__title">FlockSense Collar Node</div>
+                <div class="mui__sub">On-device behaviour classification → Wi-Fi</div>
+                <div class="mui__grid">
+                  <div class="mui__box"><small>MCU</small><strong>ESP32-C3</strong></div>
+                  <div class="mui__box"><small>Sensors</small><strong>IMU + Temp</strong></div>
+                  <div class="mui__box"><small>Status</small><strong>2 Live Collars</strong></div>
+                  <div class="mui__box"><small>Roadmap</small><strong>ML Disease Pred.</strong></div>
+                </div>
+              </div>
+              <div class="mui__chips"><span>RDF Seed Project</span><span>RIT Bengaluru</span><span>SSE Alerts</span></div>
+            </div>
+          </div></div><div class="mon__neck"></div><div class="mon__foot"></div></div>
+        </div>
+      </div>
+      <div class="card__dim"></div>
+    </article>
+
+    <article class="card flip" style="--i:1" aria-labelledby="p1">
+      <div class="card__in">
+        <div class="card__info">
+          <p class="card__meta"><span>Edge AI · NVIDIA Jetson</span><i></i><span class="no">02</span></p>
+          <h2 id="p1">Intelligent CCTV Snake Detection</h2>
+          <p class="sub">Real-time AI video analytics on Jetson Orin Nano</p>
+          <p class="desc">Designed and built a real-time AI video analytics system using OpenCV and a YOLOv11 deep learning model to detect snake intrusions from live RTSP CCTV/DVR streams. Fine-tuned on snakes vs. look-alikes (ropes, cables, hose pipes) to reduce false positives, with a Telegram Bot API alert pipeline sending instant visual evidence.</p>
+          <ul class="tags"><li>Python</li><li>OpenCV</li><li>YOLOv11</li><li>Telegram Bot API</li><li>Jetson Orin Nano</li></ul>
+          <span class="note">Low-latency on-site edge inference</span>
+        </div>
+        <div class="stage" aria-hidden="true">
+          <div class="mon"><div class="mon__body"><div class="mon__screen">
+            <div class="mon__ui">
+              <div class="mui__bar"><span class="mui__dots"><i></i><i></i><i></i></span><span class="mui__pulse">RTSP STREAM · JETSON ORIN</span></div>
+              <div>
+                <div class="mui__title">YOLOv11 Edge Inference</div>
+                <div class="mui__sub">Snakes vs. look-alikes (ropes, cables, hoses)</div>
+                <div class="mui__grid">
+                  <div class="mui__box"><small>Model</small><strong>YOLOv11 Fine-Tuned</strong></div>
+                  <div class="mui__box"><small>Pipeline</small><strong>OpenCV + RTSP</strong></div>
+                  <div class="mui__box"><small>Hardware</small><strong>Jetson Orin Nano</strong></div>
+                  <div class="mui__box"><small>Alerting</small><strong>Telegram Bot API</strong></div>
+                </div>
+              </div>
+              <div class="mui__chips"><span>On-Site Inference</span><span>Visual Evidence</span><span>Low Latency</span></div>
+            </div>
+          </div></div><div class="mon__neck"></div><div class="mon__foot"></div></div>
+        </div>
+      </div>
+      <div class="card__dim"></div>
+    </article>
+  </section>
+
+  <div class="outro">
+    <p>Building embedded, IoT, or edge vision systems?</p>
+    <button class="live" data-nav="contact">Get in touch →</button>
+  </div>
+</main>
+<script type="module" src="/src/scripts/room.ts"></script>
+</body>
+</html>

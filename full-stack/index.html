@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<title>Full-Stack Web — Jeevan A</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@100..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/src/styles/room.css" />
+<script>if(/[?&]embed\b/.test(location.search))document.documentElement.classList.add('embed');try{if(localStorage.getItem('jeevan-mode')==='dark')document.documentElement.dataset.mode='dark'}catch(e){}</script>
+</head>
+<body>
+<div class="glow" aria-hidden="true"></div>
+<header class="rn" id="rn">
+  <div class="rn__in">
+    <a class="backd" id="backDoors" href="/#works"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>Back to the doors</a>
+    <nav aria-label="Primary"><ul><li><button data-nav="home">Home</button></li><li><button data-nav="door:0" aria-current="page">Full-Stack Web</button></li><li><button data-nav="door:1">IoT &amp; Edge AI</button></li><li><button data-nav="door:2">Core Java</button></li><li><button data-nav="door:3">AI / ML &amp; Research</button></li><li><button data-nav="about">My story</button></li><li><button data-nav="contact">Contact</button></li></ul></nav>
+    <div class="rn__clock" aria-label="Local time"><span>Bengaluru</span><b data-ftime>—</b><span class="d">•</span><span class="d" data-fdate></span></div>
+    <button class="rn__menu" id="rnMenu" aria-expanded="false" aria-controls="rnPanel"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg><span>Menu</span></button>
+  </div>
+  <div class="rn__panel" id="rnPanel" role="dialog" aria-modal="true" aria-label="Menu">
+    <div class="rn__phead"><span class="rn__plbl">Menu</span><button class="rn__pclose" id="rnClose" aria-label="Close menu"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg></button></div>
+    <div class="rn__plist"><button data-nav="home">Home</button><button data-nav="door:0" aria-current="page">Full-Stack Web</button><button data-nav="door:1">IoT &amp; Edge AI</button><button data-nav="door:2">Core Java</button><button data-nav="door:3">AI / ML &amp; Research</button><button data-nav="about">My story</button><button data-nav="contact">Contact</button></div>
+    <p class="rn__pfoot">Jeevan A · imjeevv@gmail.com<br>Bengaluru, India</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="intro">
+    <h1>Full-Stack Web</h1>
+    <div>
+      <p>End-to-end web applications built with React.js, Node.js/Express.js, Python (Django), REST APIs, and relational/NoSQL databases (MySQL, PostgreSQL, MongoDB, SQLite).</p>
+      <span class="count">03 Featured Builds</span>
+    </div>
+  </section>
+
+  <section class="stack" id="stack" aria-label="Projects">
+    <article class="card" style="--i:0" aria-labelledby="p0">
+      <div class="card__in">
+        <div class="card__info">
+          <p class="card__meta"><span>MERN Stack</span><i></i><span class="no">01</span></p>
+          <h2 id="p0">EduPlans</h2>
+          <p class="sub">Full-stack academic planning web app</p>
+          <p class="desc">Built a full-stack academic planning web app for students to manage coursework and tasks. Designed RESTful APIs with Node.js/Express.js, dynamic React.js components for real-time data handling, and secure user authentication with personalized dashboards.</p>
+          <ul class="tags"><li>MongoDB</li><li>Express.js</li><li>React.js</li><li>Node.js</li><li>REST APIs</li></ul>
+          <span class="note">Full-stack MERN architecture</span>
+        </div>
+        <div class="stage" aria-hidden="true">
+          <div class="mon"><div class="mon__body"><div class="mon__screen">
+            <div class="mon__ui mon__ui--light">
+              <div class="mui__bar"><span class="mui__dots"><i></i><i></i><i></i></span><span>eduplans.app · dashboard</span></div>
+              <div>
+                <div class="mui__title">Academic Planner</div>
+                <div class="mui__sub">Personalized coursework &amp; task workspace</div>
+                <div class="mui__grid">
+                  <div class="mui__box"><small>Auth</small><strong>JWT + Protected</strong></div>
+                  <div class="mui__box"><small>API Layer</small><strong>Node + Express</strong></div>
+                  <div class="mui__box"><small>Database</small><strong>MongoDB</strong></div>
+                  <div class="mui__box"><small>Frontend</small><strong>React.js SPA</strong></div>
+                </div>
+              </div>
+              <div class="mui__chips"><span>Coursework</span><span>Task Sync</span><span>User Dashboards</span></div>
+            </div>
+          </div></div><div class="mon__neck"></div><div class="mon__foot"></div></div>
+        </div>
+      </div>
+      <div class="card__dim"></div>
+    </article>
+
+    <article class="card flip" style="--i:1" aria-labelledby="p1">
+      <div class="card__in">
+        <div class="card__info">
+          <p class="card__meta"><span>SVARKS Technologies LLP</span><i></i><span class="no">02</span></p>
+          <h2 id="p1">Django &amp; MySQL Backend</h2>
+          <p class="sub">Python Full Stack Internship · Apr – Jun 2024</p>
+          <p class="desc">Developed backend modules and RESTful CRUD functionality using Python (Django) and MySQL, following object-oriented design principles. Collaborated within an agile team in Bengaluru to design, build, and deliver scalable full-stack features on schedule.</p>
+          <ul class="tags"><li>Python</li><li>Django</li><li>MySQL</li><li>RESTful CRUD</li><li>Agile</li></ul>
+          <span class="note">Production internship delivery</span>
+        </div>
+        <div class="stage" aria-hidden="true">
+          <div class="mon"><div class="mon__body"><div class="mon__screen">
+            <div class="mon__ui">
+              <div class="mui__bar"><span class="mui__dots"><i></i><i></i><i></i></span><span>svarks · django rest</span></div>
+              <div>
+                <div class="mui__title">RESTful CRUD &amp; OOP</div>
+                <div class="mui__sub">Scalable backend modules with MySQL</div>
+                <div class="mui__grid">
+                  <div class="mui__box"><small>Framework</small><strong>Python Django</strong></div>
+                  <div class="mui__box"><small>Database</small><strong>MySQL Schema</strong></div>
+                  <div class="mui__box"><small>Design</small><strong>OOP Principles</strong></div>
+                  <div class="mui__box"><small>Workflow</small><strong>Agile Sprints</strong></div>
+                </div>
+              </div>
+              <div class="mui__chips"><span>GET / POST</span><span>PUT / DELETE</span><span>Bengaluru</span></div>
+            </div>
+          </div></div><div class="mon__neck"></div><div class="mon__foot"></div></div>
+        </div>
+      </div>
+      <div class="card__dim"></div>
+    </article>
+
+    <article class="card" style="--i:2" aria-labelledby="p2">
+      <div class="card__in">
+        <div class="card__info">
+          <p class="card__meta"><span>Real-Time Web</span><i></i><span class="no">03</span></p>
+          <h2 id="p2">FlockSense Telemetry UI</h2>
+          <p class="sub">Node.js · Express · SQLite · SSE · React.js</p>
+          <p class="desc">Developed a Node.js/Express server with SQLite, JWT-secured REST APIs, real-time Server-Sent Events (SSE), and a baseline-driven alert engine—paired with a React dashboard for live livestock monitoring and monthly analytics.</p>
+          <ul class="tags"><li>Node.js</li><li>Express.js</li><li>SQLite</li><li>Server-Sent Events</li><li>JWT</li></ul>
+          <span class="note">Live telemetry &amp; monthly analytics</span>
+        </div>
+        <div class="stage" aria-hidden="true">
+          <div class="mon"><div class="mon__body"><div class="mon__screen">
+            <div class="mon__ui">
+              <div class="mui__bar"><span class="mui__dots"><i></i><i></i><i></i></span><span class="mui__pulse">SSE STREAM LIVE</span></div>
+              <div>
+                <div class="mui__title">Farm Monitoring Console</div>
+                <div class="mui__sub">1Hz behavioural telemetry &amp; alert engine</div>
+                <div class="mui__grid">
+                  <div class="mui__box"><small>Collars Active</small><strong>2 Live (+15 Planned)</strong></div>
+                  <div class="mui__box"><small>Transport</small><strong>Wi-Fi → SSE</strong></div>
+                  <div class="mui__box"><small>Storage</small><strong>SQLite + JWT</strong></div>
+                  <div class="mui__box"><small>Alerts</small><strong>Baseline Engine</strong></div>
+                </div>
+              </div>
+              <div class="mui__chips"><span>React.js</span><span>REST APIs</span><span>RDF Seed Project</span></div>
+            </div>
+          </div></div><div class="mon__neck"></div><div class="mon__foot"></div></div>
+        </div>
+      </div>
+      <div class="card__dim"></div>
+    </article>
+  </section>
+
+  <div class="outro">
+    <p>Want to collaborate on a full-stack build?</p>
+    <button class="live" data-nav="contact">Get in touch →</button>
+  </div>
+</main>
+<script type="module" src="/src/scripts/room.ts"></script>
+</body>
+</html>
